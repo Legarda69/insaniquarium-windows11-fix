@@ -21,8 +21,13 @@ Necesitas tener Insaniquarium Deluxe instalado desde Steam.
 
 2. **Cierra el juego** si está abierto.
 3. **[Descarga el ZIP](https://github.com/Legarda69/insaniquarium-windows11-fix/archive/refs/heads/main.zip).**
-4. **Extrae el ZIP:** clic derecho → *Extraer todo*. No lo ejecutes desde adentro del ZIP.
-5. **Haz doble clic en `Instalar.bat`.** Si aparece *"Windows protegió su PC"*, pulsa *Más información* → *Ejecutar de todas formas*. Windows muestra ese aviso con los archivos descargados que no tienen firma. Puedes abrirlos antes con el Bloc de notas para ver qué hacen.
+4. **Extrae el ZIP:** clic derecho → *Extraer todo* → *Extraer*. No lo ejecutes desde adentro del ZIP.
+5. **Abre la carpeta que aparece y haz doble clic en `Instalar.bat`.** Windows avisa que no pudo comprobar el editor: pulsa *Ejecutar*. Pasa con cualquier archivo descargado que no tenga firma. Si quieres revisarlo antes, ábrelo con el Bloc de notas.
+
+   <img src="imagenes/aviso-windows.png" alt="Aviso de Windows: hay que pulsar Ejecutar" width="430">
+
+   En algunos equipos aparece *"Windows protegió su PC"*. Ahí es *Más información* → *Ejecutar de todas formas*.
+
 6. **Abre el juego desde Steam.**
 
 Cuando sale bien, se ve así:

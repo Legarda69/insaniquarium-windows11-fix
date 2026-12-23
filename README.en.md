@@ -21,8 +21,11 @@ You need Insaniquarium Deluxe installed from Steam.
 
 2. **Close the game** if it is running.
 3. **[Download the ZIP](https://github.com/Legarda69/insaniquarium-windows11-fix/archive/refs/heads/main.zip).**
-4. **Extract the ZIP:** right-click → *Extract All*. Don't run it from inside the ZIP.
-5. **Double-click `Instalar.bat`** ("install"). If you see *"Windows protected your PC"*, click *More info* → *Run anyway*. Windows shows this for downloaded files that are not signed. You can open them in Notepad first to see what they do.
+4. **Extract the ZIP:** right-click → *Extract All* → *Extract*. Don't run it from inside the ZIP.
+5. **Open the folder that appears and double-click `Instalar.bat`** ("install"). Windows warns that it could not verify the publisher: click *Run*. This happens with any downloaded file that is not signed. If you want to check it first, open it in Notepad.
+
+   Some PCs show *"Windows protected your PC"* instead. There, click *More info* → *Run anyway*.
+
 6. **Start the game from Steam.**
 
 When it works, it looks like this:
